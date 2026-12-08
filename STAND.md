@@ -211,6 +211,13 @@ Wasser und Glykogen), 3 kg wären rund 1,2 %/Woche und damit das doppelte der
 0,6-%-Grenze — Muskelmasse hat weiter Vorrang (REGELN §3). Hebel laut
 Simon: sehr sättigendes, kalorienarmes Abendessen.
 
+**Stand 08.12.2026:** Das Zwischenziel ist abgelaufen. Simon nannte am
+13.11. 80,7 kg (keine eingetragene Wiegung; letzte Wiegung in den Daten
+82,10 kg am 30.10.). Danach rund zwei Wochen Urlaub ohne Training und ohne
+Diät, Simon erwartet 2–3 kg mehr auf der Waage. Vor dem Urlaub laut Simon:
+Kraft drei Wochen lang nicht mehr gestiegen, Hunger zunehmend. Offene
+Entscheidung: wieder abnehmen oder langsam aufbauen.
+
 KFA-Einordnung: es gilt die **Bandbreite 16–19 %** (Entscheidung
 24.09.), nicht der Waagenwert. Eine zweite Caliper-Messung oder eine
 DEXA würde daraus wieder eine Zahl machen.
